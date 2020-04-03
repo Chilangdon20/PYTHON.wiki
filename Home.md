@@ -21,3 +21,7 @@ Este tipo de datos contiene ambas formas de datos (es decir, **estructurado y no
 
 
 
+FUENTE: https://datascience.foundation/sciencewhitepaper/the-data-truthfulness-a-big-data-understanding
+
+
+
